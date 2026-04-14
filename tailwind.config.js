@@ -1,0 +1,57 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'github-dark': '#0D1117',
+        'github-blue': '#58A6FF',
+        'github-green': '#238636',
+        'github-text': '#C9D1D9',
+        primary: {
+          50: '#f0f6ff',
+          100: '#e0ecff',
+          200: '#c7dcff',
+          300: '#a4c7ff',
+          400: '#7cafff',
+          500: '#58A6FF',
+          600: '#3d8bfd',
+          700: '#2568e7',
+          800: '#1a5ad4',
+          900: '#154bb8',
+        },
+        accent: {
+          50: '#f0fdf4',
+          100: '#dcfce7',
+          200: '#bbf7d0',
+          300: '#86efac',
+          400: '#4ade80',
+          500: '#238636',
+          600: '#16a34a',
+          700: '#15803d',
+          800: '#166534',
+          900: '#14532d',
+        },
+        gray: {
+          50: '#f8fafc',
+          100: '#f1f5f9',
+          200: '#e2e8f0',
+          300: '#cbd5e1',
+          400: '#94a3b8',
+          500: '#64748b',
+          600: '#475569',
+          700: '#334155',
+          800: '#1e293b',
+          850: '#0D1117',
+          900: '#0f172a',
+          950: '#020617',
+        },
+      },
+    },
+  },
+  plugins: [],
+}
